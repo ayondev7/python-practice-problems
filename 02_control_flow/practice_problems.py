@@ -29,7 +29,24 @@ Test with: 95, 82, 71, 65, 45
 """
 
 # YOUR CODE HERE:
-score = 85  # Change this to test different values
+score = input("Enter your score")
+
+def calculateGrade(score):
+    if score >=90 and score <=100:
+    return "A"
+    elif score >=80 and score <90:
+        return "B"
+    elif score >=70 and score <80:
+        return "C"
+    elif score >=60 and score <70:
+        return "D"
+    elif score <60:
+        return "F"
+    else:
+        return "Invalid Score"
+
+grade = calculateGrade(int(score))
+print(f"Your grade is: {grade}")
 
 
 
